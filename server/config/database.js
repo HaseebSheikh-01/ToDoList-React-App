@@ -3,7 +3,7 @@ import mysql from 'mysql2/promise';
 const dbConfig = {
   host: 'localhost',
   user: 'root',
-  password: '', // Update this with your MySQL password (leave empty if no password)
+  password: '', 
   database: 'to-do-list-db',
   waitForConnections: true,
   connectionLimit: 10,
